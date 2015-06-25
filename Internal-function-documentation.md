@@ -1,4 +1,4 @@
-####`private __construct()`
+####`__construct()`
 - Check if a session is already active, if not start one
 - Validates settings or use fallback
 - Checks if the user returned from steam
