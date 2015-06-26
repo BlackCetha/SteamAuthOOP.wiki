@@ -38,4 +38,3 @@ SteamAuth does not create or destroy your session if youre using one apart from 
 ####`debug()`
 - Prints the settings (including the dynamically assigned by fallback functions)
 - Prints the array of userdata
-- Prints the execution time of the script
