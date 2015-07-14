@@ -11,10 +11,6 @@
 ####`loginUrl()`
 - Builds the URL of the steam loginscreen
 
-####`goToSteam()`
-**Must be called before any text-output. Also, you might want to use `die()` directly after.**
-- Redirects the user to the steam loginscreen
-
 ####`private static validate()`
 - Creates a URL to validate the users login against
 - Populates POST-query with data and send it
